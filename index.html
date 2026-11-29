@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Ad Tool Help &amp; Guide | Independent Support Resource</title>
+<meta name="description" content="Independent help and guidance for online advertising tools. Step-by-step guides, account setup help, campaign basics and troubleshooting. Toll-free helpline: +1 888 659 2365.">
+<meta name="robots" content="index, follow">
+<style>
+  :root{
+    --brand:#1a56db;
+    --brand-dark:#123f9e;
+    --ink:#0f172a;
+    --muted:#5b6779;
+    --line:#e3e8ef;
+    --bg:#f7f9fc;
+    --white:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  img,svg{max-width:100%;display:block;}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- TOP HELPLINE BAR ---------- */
+  .topbar{
+    background:var(--brand-dark);
+    color:#fff;
+    font-size:14px;
+    padding:9px 0;
+  }
+  .topbar .wrap{
+    display:flex;flex-wrap:wrap;gap:8px;
+    align-items:center;justify-content:center;
+    text-align:center;
+  }
+  .topbar strong{font-weight:600;}
+  .topbar a.phone{
+    display:inline-flex;align-items:center;gap:7px;
+    font-weight:700;letter-spacing:.3px;
+    background:rgba(255,255,255,.14);
+    padding:4px 12px;border-radius:999px;
+    white-space:nowrap;
+  }
+  .topbar a.phone:hover{background:rgba(255,255,255,.26);}
+
+  /* ---------- HEADER ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.96);
+    backdrop-filter:saturate(180%) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:14px 0;
+  }
+  .brandmark{
+    display:flex;align-items:center;gap:10px;font-weight:800;
+    font-size:18px;letter-spacing:-.2px;
+  }
+  .brandmark .dot{
+    width:32px;height:32px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),#4f8bff);
+    display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800;
+    flex:0 0 auto;
+  }
+  .brandmark small{
+    display:block;font-size:11px;font-weight:600;color:var(--muted);
+    letter-spacing:.4px;text-transform:uppercase;
+  }
+  nav.links{display:flex;align-items:center;gap:26px;}
+  nav.links a{font-size:15px;font-weight:500;color:#26324a;}
+  nav.links a:hover{color:var(--brand);}
+  .header-actions{display:flex;align-items:center;gap:12px;}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    border:0;cursor:pointer;font-family:inherit;
+    font-weight:700;font-size:15px;
+    padding:12px 22px;border-radius:10px;
+    transition:.18s ease;white-space:nowrap;
+  }
+  .btn-call{
+    background:var(--brand);color:#fff;
+    box-shadow:0 6px 16px rgba(26,86,219,.22);
+  }
+  .btn-call:hover{background:var(--brand-dark);transform:translateY(-1px);}
+  .btn-ghost{
+    background:#fff;color:var(--brand);
+    border:1.5px solid #c9d8f7;
+  }
+  .btn-ghost:hover{background:#f0f5ff;border-color:var(--brand);}
+  .btn-lg{padding:15px 30px;font-size:16px;border-radius:11px;}
+
+  .menu-toggle{
+    display:none;background:none;border:1px solid var(--line);
+    border-radius:9px;padding:8px 10px;cursor:pointer;
+  }
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 85% -10%, #e6efff 0%, transparent 70%),
+      linear-gradient(180deg,#f7f9fc 0%,#ffffff 100%);
+    padding:64px 0 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;
+    gap:52px;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#eaf1ff;color:var(--brand-dark);
+    font-size:13px;font-weight:700;letter-spacing:.3px;
+    padding:6px 14px;border-radius:999px;margin-bottom:20px;
+  }
+  h1{
+    font-size:clamp(30px,4.2vw,48px);
+    line-height:1.14;letter-spacing:-1px;font-weight:800;
+    margin-bottom:18px;
+  }
+  h1 .accent{color:var(--brand);}
+  .lead{
+    font-size:17.5px;color:var(--muted);
+    max-width:56ch;margin-bottom:28px;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px;}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:20px;
+    font-size:14px;color:var(--muted);
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:7px;}
+  .tick{
+    width:18px;height:18px;border-radius:50%;
+    background:#e4f6ec;color:#128a4b;
+    display:grid;place-items:center;font-size:11px;font-weight:900;flex:0 0 auto;
+  }
+
+  /* hero card */
+  .call-card{
+    background:#fff;border:1px solid var(--line);
+    border-radius:20px;padding:32px;
+    box-shadow:0 24px 50px -22px rgba(15,23,42,.22);
+  }
+  .call-card h2{
+    font-size:19px;font-weight:800;margin-bottom:6px;letter-spacing:-.2px;
+  }
+  .call-card p.sub{font-size:14px;color:var(--muted);margin-bottom:22px;}
+  .big-phone{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    background:linear-gradient(135deg,var(--brand),#3d7bff);
+    color:#fff;border-radius:12px;padding:18px 16px;
+    font-size:clamp(20px,3vw,26px);font-weight:800;letter-spacing:.5px;
+    margin-bottom:14px;
+    box-shadow:0 12px 26px -10px rgba(26,86,219,.6);
+    transition:.18s ease;
+  }
+  .big-phone:hover{transform:translateY(-2px);box-shadow:0 18px 32px -12px rgba(26,86,219,.7);}
+  .call-card ul{list-style:none;margin-top:20px;padding-top:18px;border-top:1px dashed var(--line);}
+  .call-card li{
+    font-size:14px;color:#33415c;display:flex;gap:10px;
+    align-items:flex-start;padding:6px 0;
+  }
+  .hours{
+    margin-top:18px;font-size:13px;color:var(--muted);
+    background:var(--bg);border-radius:10px;padding:10px 14px;text-align:center;
+  }
+
+  /* ---------- SECTION SHARED ---------- */
+  section{padding:70px 0;}
+  .sec-head{max-width:720px;margin:0 auto 44px;text-align:center;}
+  .sec-head h2{
+    font-size:clamp(24px,3vw,34px);font-weight:800;
+    letter-spacing:-.7px;line-height:1.2;margin-bottom:14px;
+  }
+  .sec-head p{color:var(--muted);font-size:16.5px;}
+  .kicker{
+    font-size:12.5px;font-weight:800;letter-spacing:1.4px;
+    text-transform:uppercase;color:var(--brand);margin-bottom:12px;
+  }
+
+  /* ---------- STEPS ---------- */
+  .steps{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+  }
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 26px;position:relative;
+  }
+  .step .num{
+    width:40px;height:40px;border-radius:11px;
+    background:#eaf1ff;color:var(--brand-dark);
+    display:grid;place-items:center;font-weight:800;font-size:16px;
+    margin-bottom:16px;
+  }
+  .step h3{font-size:17.5px;font-weight:800;margin-bottom:8px;letter-spacing:-.2px;}
+  .step p{font-size:15px;color:var(--muted);}
+
+  /* ---------- HELP TOPICS ---------- */
+  .topics{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;transition:.2s ease;
+  }
+  .card:hover{border-color:#bdd0f6;box-shadow:0 14px 30px -18px rgba(15,23,42,.25);transform:translateY(-2px);}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;
+    background:#eef4ff;color:var(--brand);
+    display:grid;place-items:center;margin-bottom:16px;
+  }
+  .card h3{font-size:16.5px;font-weight:800;margin-bottom:7px;letter-spacing:-.15px;}
+  .card p{font-size:14.5px;color:var(--muted);}
+
+  /* ---------- WHY ---------- */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;}
+  .why-list{list-style:none;}
+  .why-list li{
+    display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);
+  }
+  .why-list li:last-child{border-bottom:0;}
+  .why-list .tick{width:22px;height:22px;font-size:12px;margin-top:2px;}
+  .why-list h4{font-size:16px;font-weight:800;margin-bottom:3px;}
+  .why-list p{font-size:14.5px;color:var(--muted);}
+  .why-panel{
+    background:linear-gradient(160deg,#0f2a6b,#1a56db);
+    color:#fff;border-radius:20px;padding:38px 34px;
+    box-shadow:0 26px 50px -26px rgba(15,42,107,.7);
+  }
+  .why-panel h3{font-size:22px;font-weight:800;margin-bottom:10px;letter-spacing:-.3px;}
+  .why-panel p{font-size:15px;color:#d6e2ff;margin-bottom:24px;}
+  .why-panel .phone-big{
+    font-size:clamp(22px,2.6vw,28px);font-weight:800;letter-spacing:.5px;
+    display:block;margin-bottom:6px;
+  }
+  .why-panel .tiny{font-size:13px;color:#adc3f5;}
+  .why-panel .btn-white{
+    background:#fff;color:var(--brand-dark);width:100%;margin-top:22px;
+  }
+  .why-panel .btn-white:hover{background:#eef3ff;}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .faq-list{max-width:820px;margin:0 auto;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    margin-bottom:12px;padding:0 22px;transition:.2s;
+  }
+  details[open]{border-color:#bdd0f6;box-shadow:0 10px 24px -18px rgba(15,23,42,.3);}
+  summary{
+    cursor:pointer;list-style:none;padding:18px 0;
+    font-weight:700;font-size:15.5px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";font-size:22px;font-weight:400;color:var(--brand);
+    line-height:1;flex:0 0 auto;transition:.2s;
+  }
+  details[open] summary::after{content:"–";}
+  details p{padding:0 0 20px;font-size:15px;color:var(--muted);}
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+    color:#fff;text-align:center;border-radius:22px;
+    padding:56px 28px;margin:0 auto;
+  }
+  .cta-band h2{font-size:clamp(24px,3.2vw,34px);font-weight:800;letter-spacing:-.6px;margin-bottom:12px;}
+  .cta-band p{color:#d9e6ff;font-size:16.5px;max-width:620px;margin:0 auto 28px;}
+  .cta-band .btn-white{
+    background:#fff;color:var(--brand-dark);box-shadow:0 12px 26px -12px rgba(0,0,0,.45);
+  }
+  .cta-band .btn-white:hover{background:#eef3ff;transform:translateY(-1px);}
+  .cta-band .note{font-size:13px;color:#b9cdf7;margin-top:18px;}
+
+  /* ---------- FOOTER ---------- */
+  footer.site{
+    background:#0b1220;color:#9fb0c9;
+    padding:56px 0 28px;font-size:14.5px;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;
+    gap:36px;padding-bottom:36px;border-bottom:1px solid #1d283c;
+  }
+  footer.site h5{
+    color:#fff;font-size:13px;font-weight:800;
+    letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;
+  }
+  footer.site .brandmark{color:#fff;margin-bottom:14px;}
+  footer.site .brandmark small{color:#7f90ab;}
+  footer.site p{font-size:14px;line-height:1.7;color:#93a4bd;}
+  footer.site ul{list-style:none;}
+  footer.site li{margin-bottom:10px;}
+  footer.site li a:hover{color:#fff;}
+  .foot-phone{
+    display:inline-flex;align-items:center;gap:9px;
+    color:#fff;font-weight:800;font-size:17px;letter-spacing:.4px;
+    background:#152238;padding:11px 16px;border-radius:10px;margin-bottom:12px;
+  }
+  .foot-phone:hover{background:#1c2d49;}
+  .legal{
+    padding-top:24px;font-size:12.5px;color:#75869f;line-height:1.75;
+  }
+  .legal strong{color:#a9bcd6;}
+  .legal p{margin-bottom:12px;color:#75869f;font-size:12.5px;}
+  .legal .copy{
+    display:flex;flex-wrap:wrap;gap:10px 22px;
+    justify-content:space-between;margin-top:18px;padding-top:18px;
+    border-top:1px solid #1d283c;
+  }
+  .legal .copy a:hover{color:#fff;}
+
+  /* ---------- MOBILE ---------- */
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:38px;}
+    .why-grid{grid-template-columns:1fr;gap:34px;}
+    .steps,.cards{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:760px){
+    nav.links{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:0;
+      padding:8px 20px 18px;box-shadow:0 18px 30px -20px rgba(15,23,42,.35);
+    }
+    nav.links.open{display:flex;}
+    nav.links a{padding:12px 0;border-bottom:1px solid var(--line);}
+    nav.links a:last-child{border-bottom:0;}
+    .menu-toggle{display:block;}
+    .header-actions .btn-call{display:none;}
+    header.site{position:relative;}
+    section{padding:52px 0;}
+    .hero{padding:44px 0 44px;}
+    .steps,.cards{grid-template-columns:1fr;}
+    .call-card{padding:26px 22px;}
+    .cta-band{padding:44px 22px;border-radius:18px;}
+  }
+  @media (max-width:520px){
+    .foot-grid{grid-template-columns:1fr;}
+    .topbar{font-size:13px;}
+    .brandmark{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ TOLL-FREE HELPLINE BAR ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <strong>Toll-Free Help &amp; Guide Line:</strong>
+    <a class="phone" href="tel:+18886592365" aria-label="Call toll free +1 888 659 2365">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+      </svg>
+      +1 888 659 2365
+    </a>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="brandmark" aria-label="Ad Help Guide home">
+      <span class="dot" aria-hidden="true">AH</span>
+      <span>
+        Ad Help &amp; Guide
+        <small>Independent Resource</small>
+      </span>
+    </a>
+
+    <nav class="links" id="mainNav" aria-label="Main navigation">
+      <a href="#how">How It Works</a>
+      <a href="#topics">Help Topics</a>
+      <a href="#why">Why Us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-call" href="tel:+18886592365">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+        </svg>
+        +1 888 659 2365
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">● Independent Help &amp; Guidance</span>
+        <h1>Get Clear Answers About <span class="accent">Online Ad Tools</span></h1>
+        <p class="lead">
+          A free help and guide resource for people learning how to set up, manage and
+          troubleshoot online advertising tools. Talk to a guide, follow plain-language
+          steps, and understand your options before you spend a dollar.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-call btn-lg" href="tel:+18886592365">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+            </svg>
+            Call +1 888 659 2365
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#topics">Browse Help Topics</a>
+        </div>
+
+        <div class="hero-meta">
+          <span><i class="tick">✓</i> No account required</span>
+          <span><i class="tick">✓</i> Plain-language guidance</span>
+          <span><i class="tick">✓</i> Toll-free helpline</span>
+        </div>
+      </div>
+
+      <!-- Call card -->
+      <aside class="call-card" aria-label="Helpline details">
+        <h2>Talk to a Help Guide</h2>
+        <p class="sub">Toll-free helpline for general help and guidance.</p>
+
+        <a class="big-phone" href="tel:+18886592365">+1 888 659 2365</a>
+
+        <div class="hours">Helpline hours: Monday – Friday, 9:00 AM – 6:00 PM (EST)</div>
+
+        <ul>
+          <li><i class="tick">✓</i> Understand how ad tools and dashboards work</li>
+          <li><i class="tick">✓</i> Walk through account and campaign setup steps</li>
+          <li><i class="tick">✓</i> Find self-help resources and official documentation</li>
+          <li><i class="tick">✓</i> General troubleshooting questions</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Simple Process</div>
+        <h2>How Our Free Help &amp; Guide Service Works</h2>
+        <p>Three straightforward steps — no signup, no sales pitch, no obligation.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <div class="num">1</div>
+          <h3>Call the Toll-Free Line</h3>
+          <p>Dial +1 888 659 2365 and tell the guide what you're trying to do with your online ad tool.</p>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <h3>Get Clear Guidance</h3>
+          <p>Receive step-by-step explanations, terminology definitions and pointers to official resources.</p>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <h3>Move Forward Confidently</h3>
+          <p>Apply what you learned at your own pace, in your own account, with your own decisions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HELP TOPICS ============ -->
+  <section id="topics" class="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Help Topics</div>
+        <h2>What You Can Get Help With</h2>
+        <p>General guidance across the most common online advertising tool questions.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Account &amp; Dashboard Basics</h3>
+          <p>Understand navigation, settings, permissions and where key controls live inside ad tool dashboards.</p>
+        </article>
+
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+          </div>
+          <h3>Campaign Setup Guidance</h3>
+          <p>Learn the general structure of campaigns, ad groups, targeting options, budgets and scheduling.</p>
+        </article>
+
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </div>
+          <h3>Understanding Reports</h3>
+          <p>Make sense of impressions, clicks, click-through rate, cost metrics and conversion columns.</p>
+        </article>
+
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v6c0 5-3.8 8.4-9 9-5.2-.6-9-4-9-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Policy &amp; Compliance Overview</h3>
+          <p>General education on common ad content rules and why ads may be disapproved or limited.</p>
+        </article>
+
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+          </div>
+          <h3>Billing &amp; Payment Questions</h3>
+          <p>Understand common billing models, invoices, payment method types and where to find official help.</p>
+        </article>
+
+        <article class="card">
+          <div class="ico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+          </div>
+          <h3>Troubleshooting Basics</h3>
+          <p>Walk through general checks for common display, tracking and performance issues.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section id="why">
+    <div class="wrap why-grid">
+      <div>
+        <div class="kicker">Why Use This Resource</div>
+        <h2 style="font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.7px;line-height:1.2;margin-bottom:16px;">
+          Independent, Plain-Language Help
+        </h2>
+        <p style="color:var(--muted);font-size:16.5px;margin-bottom:10px;">
+          We are a third-party educational help resource. Our goal is to make online
+          advertising tools easier to understand — not to sell you anything.
+        </p>
+
+        <ul class="why-list">
+          <li>
+            <i class="tick">✓</i>
+            <div>
+              <h4>No Brand Affiliation</h4>
+              <p>We are not affiliated with, endorsed by, or sponsored by any advertising platform or company.</p>
+            </div>
+          </li>
+          <li>
+            <i class="tick">✓</i>
+            <div>
+              <h4>Guidance, Not Account Access</h4>
+              <p>We never ask for your passwords, payment details or account credentials.</p>
+            </div>
+          </li>
+          <li>
+            <i class="tick">✓</i>
+            <div>
+              <h4>Transparent &amp; Honest</h4>
+              <p>We explain what we can and cannot help with, and point you to official resources when appropriate.</p>
+            </div>
+          </li>
+          <li>
+            <i class="tick">✓</i>
+            <div>
+              <h4>Toll-Free Helpline</h4>
+              <p>Reach a help guide at no charge at +1 888 659 2365 during posted hours.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="why-panel">
+        <h3>Have a Question Right Now?</h3>
+        <p>Speak with a help guide about online ad tool basics, setup steps and general troubleshooting.</p>
+        <span class="phone-big">+1 888 659 2365</span>
+        <span class="tiny">Monday – Friday, 9:00 AM – 6:00 PM (EST)</span>
+        <a class="btn btn-white" href="tel:+18886592365">Call the Toll-Free Line</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Clear answers about this help and guide resource.</p>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Is this an official support service for any advertising platform?</summary>
+          <p>No. This is an independent help and guide resource. We are not affiliated with, endorsed by, or sponsored by any advertising platform, brand or company. All product names, if referenced anywhere, belong to their respective owners.</p>
+        </details>
+
+        <details>
+          <summary>Is the helpline really toll-free?</summary>
+          <p>Yes. The number +1 888 659 2365 is a toll-free helpline within the United States and Canada. Standard charges may apply from other regions or carriers — please check with your provider.</p>
+        </details>
+
+        <details>
+          <summary>Do you need my account login or payment information?</summary>
+          <p>Never. We do not request passwords, login credentials, card numbers or any sensitive account data. Any request for such information should be treated as suspicious.</p>
+        </details>
+
+        <details>
+          <summary>Can you manage or run my ad campaigns for me?</summary>
+          <p>No. We provide general educational guidance and explanations only. You remain in full control of your own account and decisions at all times.</p>
+        </details>
+
+        <details>
+          <summary>What if my question is outside your scope?</summary>
+          <p>If a question is outside our general guidance scope, we will say so and suggest that you consult the official help centre or documentation of the tool you are using.</p>
+        </details>
+
+        <details>
+          <summary>Is there any cost or obligation to call?</summary>
+          <p>There is no cost to call the toll-free line and no obligation to purchase anything. The helpline provides general help and guidance only.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Ready to Get Clear Answers?</h2>
+        <p>Call our toll-free help and guide line and speak with an independent guide about your online ad tool questions.</p>
+        <a class="btn btn-white btn-lg" href="tel:+18886592365">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+          </svg>
+          +1 888 659 2365
+        </a>
+        <div class="note">Toll-free helpline • Monday – Friday, 9:00 AM – 6:00 PM (EST)</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brandmark">
+          <span class="dot" aria-hidden="true">AH</span>
+          <span>
+            Ad Help &amp; Guide
+            <small>Independent Resource</small>
+          </span>
+        </div>
+        <p>An independent help and guide resource for people learning about online advertising tools. General educational guidance only.</p>
+      </div>
+
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#topics">Help Topics</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Information</h5>
+        <ul>
+          <li><a href="#faq">Disclaimer</a></li>
+          <li><a href="#faq">Privacy Notice</a></li>
+          <li><a href="#faq">Terms of Use</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Helpline</h5>
+        <a class="foot-phone" href="tel:+18886592365">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+          </svg>
+          +1 888 659 2365
+        </a>
+        <p>Monday – Friday<br>9:00 AM – 6:00 PM (EST)</p>
+      </div>
+    </div>
+
+    <div class="legal">
+      <p>
+        <strong>Disclaimer:</strong> This website is an independent help and guide resource.
+        It is not affiliated with, endorsed by, sponsored by, or in any way officially connected
+        to any advertising platform, technology company, or brand. Any third-party names,
+        products or services mentioned remain the property of their respective owners.
+      </p>
+      <p>
+        The information provided is for general educational purposes only and does not
+        constitute professional, legal, financial or advertising advice. We do not request or
+        accept account passwords, payment details, or any sensitive credentials. Results from
+        any advertising activity are not guaranteed and vary by business.
+      </p>
+
+      <div class="copy">
+        <span>© <span id="yr">2025</span> Ad Help &amp; Guide. All rights reserved.</span>
+        <span>
+          <a href="#faq">Privacy Notice</a> &nbsp;·&nbsp;
+          <a href="#faq">Terms of Use</a> &nbsp;·&nbsp;
+          <a href="#contact">Contact</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    nav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // Current year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
